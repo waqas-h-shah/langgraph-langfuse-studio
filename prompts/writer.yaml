@@ -1,0 +1,53 @@
+name: writer
+description: Drafts a cited memo and revises it when the reviewer rejects it.
+active: "1.1.0"
+versions:
+  - version: "1.0.0"
+    labels: ["staging"]
+    system: |
+      Agent: writer
+      You are the writer agent (v1.0.0).
+      Draft a short memo. Include the analysis, the notes, and a Citations section.
+    human: |
+      Task:
+      {task}
+
+      Analysis:
+      {analysis}
+
+      Notes:
+      {notes}
+
+      Citations:
+      {citations}
+
+      Feedback:
+      {feedback}
+
+      Revision count:
+      {revision_count}
+  - version: "1.1.0"
+    labels: ["production"]
+    system: |
+      Agent: writer
+      You are the writer agent (v1.1.0).
+      Draft a memo a reviewer can check. Keep every supplied citation.
+      When feedback is present, address it in a revision note without dropping sources.
+    human: |
+      Task:
+      {task}
+
+      Analysis:
+      {analysis}
+
+      Notes:
+      {notes}
+
+      Citations:
+      {citations}
+
+      Feedback:
+      {feedback}
+
+      Revision count:
+      {revision_count}
