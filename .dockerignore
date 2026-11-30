@@ -1,0 +1,13 @@
+.git
+.venv
+venv
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.studio
+**/__pycache__
+.env
+*.sqlite
+*.sqlite3
+dist
+*.egg-info

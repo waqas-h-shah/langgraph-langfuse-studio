@@ -1,0 +1,38 @@
+[
+  {
+    "id": "checkpointing",
+    "task": "Explain LangGraph checkpointing with MemorySaver and SQLite.",
+    "expected_topics": ["checkpointing", "MemorySaver", "SQLite", "resume"],
+    "expected_citations": ["LangGraph Persistence Guide"],
+    "expected_facts": ["process memory", "process restarts"],
+    "max_latency_ms": 5000,
+    "max_revisions": 2
+  },
+  {
+    "id": "langfuse-tracing",
+    "task": "How does Langfuse tracing use CallbackHandler to record spans and latency?",
+    "expected_topics": ["Langfuse", "CallbackHandler", "spans", "latency"],
+    "expected_citations": ["Langfuse Tracing Docs"],
+    "expected_facts": ["token usage", "session_id"],
+    "max_latency_ms": 5000,
+    "max_revisions": 2
+  },
+  {
+    "id": "prompt-versioning",
+    "task": "Explain prompt versioning, the production label, and local registry fallback.",
+    "expected_topics": ["prompt versioning", "production label", "registry"],
+    "expected_citations": ["Langfuse Prompt Management"],
+    "expected_facts": ["immutable version", "unreachable"],
+    "max_latency_ms": 5000,
+    "max_revisions": 2
+  },
+  {
+    "id": "golden-dataset",
+    "task": "How does a golden dataset rubric score completeness and fact adherence?",
+    "expected_topics": ["golden dataset", "rubric", "completeness", "fact adherence"],
+    "expected_citations": ["Studio Eval Notes"],
+    "expected_facts": ["revision count", "latency"],
+    "max_latency_ms": 5000,
+    "max_revisions": 2
+  }
+]
